@@ -6,7 +6,7 @@ L'**obiettivo** di questo progetto è quello di realizzare un programma che dato
 
 La **risorsa** utilizzata è il software NetBeans.
 
-
+Le **conoscenze** che abbiamo utilizzato per realizzare questo programma sono: conoscenza del linguaggio java e dell'uso di NetBeans , conoscenza del c++ e uso di visual studio.
 
 
 
