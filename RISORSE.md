@@ -1,3 +1,1 @@
-La **risorsa** utilizzata è il software NetBeans e ambiente di sviluppo VisualStudio.
-
-Le **conoscenze** che abbiamo utilizzato per realizzare questo programma sono: conoscenza del linguaggio java e dell'uso di NetBeans , conoscenza del c++ e uso di visual studio.
+Le **conoscenze** che abbiamo utilizzato per realizzare questo programma sono: conoscenza del linguaggio java e dell'uso di NetBeans , conoscenza del c++ e uso di visual studio (per quanto riguarda l'implementazione del programma) conoscenza e uso di github nelle sue versioni sw e web (per la documentazione del progetto).
