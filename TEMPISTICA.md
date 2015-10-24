@@ -1,1 +1,1 @@
-Progetto iniziato il 21/09/15 e terminato il 04/10/15
+Progetto **iniziato** il **21/09/15** e **terminato** il **04/10/15**
