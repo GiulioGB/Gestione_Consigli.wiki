@@ -12,4 +12,3 @@ Prima di iniziare a mettere insieme del codice, abbiamo scritto su carta una boz
 
 5) **main** -> Principalmente Ballabio, Castelli con la collaborazione di Pellizzer e Molteni qualora si presentassero ( e se ne sono presentati) problemi (vengono eseguite operazioni di lettura dai file .csv che ne nostro caso avevano la funzione di database e viene fatto il confronto per trovare eventuali sovrapposizioni stampando a video i consigli sovrapposti)
 
-Le **conoscenze** che abbiamo utilizzato per realizzare questo programma sono: conoscenza del linguaggio java e dell'uso di NetBeans , conoscenza del c++ e uso di visual studio (per quanto riguarda l'implementazione del programma) conoscenza e uso di github nelle sue versioni sw e web (per la documentazione del progetto).
